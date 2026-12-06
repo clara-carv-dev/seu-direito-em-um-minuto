@@ -11,7 +11,7 @@ se quiser, ser conectada a uma advogada especializada. O botão "Não estou segu
 apaga os dados dela imediatamente.
 
 ## Como ver
-Acesse o protótipo: [link do site]
+Acesse o protótipo: (https://legendary-salamander-00e0de.netlify.app/)
 Ou baixe o arquivo index.html e abra no navegador (é preciso ter internet,
 pois o arquivo carrega estilos e fontes online).
 
