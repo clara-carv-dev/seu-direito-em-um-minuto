@@ -1,0 +1,1 @@
+# seu-direito-em-um-minuto
